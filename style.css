@@ -1,0 +1,101 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ffc0cb, #ffb6c1, #fcbad3);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.quiz-container {
+  background: white;
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(255, 182, 193, 0.8);
+  width: 90%;
+  max-width: 450px;
+  padding: 30px;
+  text-align: center;
+  position: relative;
+}
+
+h1 {
+  color: #ff4fa3;
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+}
+
+#flashcard {
+  background: #ffe6ef;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(255, 182, 193, 0.5);
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#question-text {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+#options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.option-btn {
+  background: white;
+  border: 2px solid #ff69b4;
+  border-radius: 10px;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+.option-btn:hover {
+  background: #ffb6c1;
+  color: white;
+}
+
+.option-btn.selected {
+  background: #ff69b4;
+  color: white;
+}
+
+#next-btn {
+  background: #ff69b4;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+  width: 100%;
+}
+
+#next-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#next-btn:hover:not(:disabled) {
+  background: #ff4fa3;
+}
+
+.hidden {
+  display: none;
+}
+
+#result {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #ff4fa3;
+}
